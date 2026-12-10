@@ -1,0 +1,7 @@
+cache/
+datasets/
+__pycache__/
+*.pyc
+third_party/libbsc/*.o
+third_party/libbsc/libbsc.a
+third_party/libbsc/bsc

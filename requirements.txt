@@ -1,0 +1,9 @@
+# Versions used for the paper's experiments
+numpy==2.4.3
+pandas==3.0.1
+scipy==1.17.1
+matplotlib==3.10.8
+seaborn==0.13.2
+padasip==1.2.2
+# Only for experiments/run_zfp.py
+zfpy
